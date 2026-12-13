@@ -1,4 +1,4 @@
-# STM32F103 电赛开发板
+# STM32F103 电赛开发板 非原创（by BilibiliExpert）
 
 ![status](https://img.shields.io/badge/status-v1.0%20%E5%8E%9F%E7%90%86%E5%9B%BE%E5%AE%8C%E6%88%90%20%C2%B7%20PCB%20%E5%B8%83%E5%B1%80%E4%B8%AD-orange)
 ![eda](https://img.shields.io/badge/EDA-%E7%AB%8B%E5%88%9BEDA%20Pro-1a7f37)
