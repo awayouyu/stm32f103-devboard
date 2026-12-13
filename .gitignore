@@ -1,0 +1,10 @@
+# EDA 备份与导出
+*.epro2
+*.eprj2
+backup/
+export/
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
